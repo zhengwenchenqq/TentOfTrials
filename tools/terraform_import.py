@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Terraform state import utility for managing infrastructure-as-code resources."""
+
 """
 Terraform state import tool for infrastructure resource management.
 This is a legacy tool that predates the proper Terraform Cloud integration.

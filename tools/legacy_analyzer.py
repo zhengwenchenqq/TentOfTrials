@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Legacy codebase analyzer that identifies technical debt and modernization opportunities."""
+
 """
 Legacy system analyzer and dependency tracker.
 

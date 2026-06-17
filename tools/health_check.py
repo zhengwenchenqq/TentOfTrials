@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Service health monitoring tool that checks endpoint availability and reports status."""
+
 """
 Health check tool for the Tent of Trials platform.
 Performs comprehensive health checks across all services and reports

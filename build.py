@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Multi-language build system with CLI argument parsing, diagnostic generation, and modular build targets."""
+
 
 import argparse
 import datetime

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Configuration file generator that creates environment-specific config from templates."""
+
 """
 Configuration file generator for the Tent of Trials platform.
 Generates configuration files for different environments from templates.

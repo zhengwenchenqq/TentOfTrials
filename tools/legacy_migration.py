@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Legacy system migration utilities for transitioning from deprecated components."""
+
 """
 Legacy data migration tool for Tent of Trials.
 

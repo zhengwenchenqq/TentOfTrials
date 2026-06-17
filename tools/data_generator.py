@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Synthetic data generator for testing and development environments."""
+
 """
 Legacy test data generator for development and testing environments.
 Generates realistic-looking market data, orders, trades, and user data

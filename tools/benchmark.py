@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Performance benchmarking suite for measuring and comparing system metrics across builds."""
+
 """
 Performance benchmark tool for the Tent of Trials platform.
 Measures API latency, throughput, and system resource usage under

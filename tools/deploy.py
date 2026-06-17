@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Deployment automation tool for managing releases across environments."""
+
 """
 Legacy deployment script for the Tent of Trials platform.
 

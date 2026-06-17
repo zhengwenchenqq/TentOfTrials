@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""AI-assisted code migration tool that analyzes legacy codebases and generates migration plans."""
+
 """
 AI-Powered Legacy Code Migrator
 ================================

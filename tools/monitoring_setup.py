@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Monitoring infrastructure setup tool for configuring alerts and dashboards."""
+
 """
 Monitoring setup and configuration tool for the Tent of Trials platform.
 Configures Prometheus, Grafana, Alertmanager, and related monitoring
